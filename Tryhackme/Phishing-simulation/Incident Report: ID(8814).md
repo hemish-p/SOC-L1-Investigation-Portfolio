@@ -32,5 +32,5 @@
 * Screenshot 1 (Splunk Search Overview & Email Event): `../Screenshots/ss1.png`
 * Screenshot 2 (Email Headers & Payload Details): `../Screenshots/ss2.png`
 
-![Splunk Search Overview](../Screenshots/id8814-splunk-overview.png)
-![Email Headers and Details](../Screenshots/id8814-email-details.png)
+![Splunk Search Overview](../Screenshots/ss1.png)
+![Email Headers and Details](../Screenshots/ss2.png)
