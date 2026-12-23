@@ -29,6 +29,6 @@
 
 ## 5. Evidence Screenshots
 
-![Splunk Search Query](../Screenshots/ss1.png)
-![Splunk Email Logs](../Screenshots/ss2.png)
+![Splunk Search Query](../../Screenshots/ss1.png)
+![Splunk Email Logs](../../Screenshots/ss2.png)
 
