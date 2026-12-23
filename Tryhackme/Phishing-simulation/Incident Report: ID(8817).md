@@ -35,7 +35,6 @@
 * Search and purge the email from all other users' inboxes.
 
 ## 6. Evidence Screenshots
-(../../Screenshots/id-8817(1).png)
-(../../Screenshots/id-8817(2).png)
-(../../Screenshots/id-8817(3).png)
-(../../Screenshots/id-8817(4).png)
+![SIEM](../../Screenshots/id-8817(1).png)
+![Threat-Inelligence](../../Screenshots/id-8817(3).png)
+![Threat-Inelligence](../../Screenshots/id-8817(4).png)
