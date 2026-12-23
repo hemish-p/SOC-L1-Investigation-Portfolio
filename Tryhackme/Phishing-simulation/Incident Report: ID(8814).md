@@ -29,8 +29,6 @@
 
 ## 5. Evidence Screenshots
 
-* Screenshot 1 (Splunk Search Overview & Email Event): `../Screenshots/ss1.png`
-* Screenshot 2 (Email Headers & Payload Details): `../Screenshots/ss2.png`
+![Splunk Search Query](../Screenshots/ss1.png)
+![Splunk Email Logs](../Screenshots/ss2.png)
 
-![Splunk Search Overview](../Screenshots/ss1.png)
-![Email Headers and Details](../Screenshots/ss2.png)
